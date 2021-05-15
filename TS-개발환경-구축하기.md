@@ -19,7 +19,7 @@
 - 따라서 프로젝트를 실행할 때 어떤 패키지가 필요한지 알 수 있습니다.
 - npm install --save [name]    :   [name] 패키지 정보가 package.json 파일의 dependencies 항목에 등록됩니다. (단축옵션 -S)
 - npm install --save-dev [name]    :   [name] 패키지 정보가 package.json 파일의 devDependencies 항목에 등록됩니다. (단축옵션 -D)
-
+- npm install -D typescript ts-node
 - npm install -D @types/node   :    js 의 기본 타입들에 대한 정보
 
 ### 2. tsconfig.json 만들기
